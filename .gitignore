@@ -1,0 +1,32 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 虚拟环境
+.venv/
+
+# Python 安装和构建生成物
+*.egg-info/
+build/
+dist/
+
+# 密钥和本地配置
+.env
+.env.*
+
+# 本地数据库和上传文件
+*.db
+*.sqlite
+*.sqlite3
+uploads/
+
+# 工具缓存
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# 编辑器和系统文件
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
